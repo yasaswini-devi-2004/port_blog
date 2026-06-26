@@ -1,7 +1,7 @@
 import nodemailer from "nodemailer";
 
 export async function POST(req) {
-  try {
+   try {
     const data = await req.json();
 
     console.log("New contact form submission");
@@ -31,6 +31,9 @@ export async function POST(req) {
         <p><b>Message:</b> ${summary}</p>
       `,
     };
+    console.log("EMAIL_USER:", process.env.EMAIL_USER);
+  console.log("EMAIL_PASS:", process.env.EMAIL_PASS ? "Found" : "Missing");
+  console.log("Starting email send...");
 
     await transporter.sendMail(mailOptions);
 
