@@ -1,0 +1,218 @@
+.container {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.section {
+  padding: 5rem 0;
+}
+
+/* ── Contact Page ───────────────────────────────────────────── */
+.contactLayout {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 3rem;
+  align-items: flex-start;
+  padding-top: 2rem;
+  margin-bottom:2rem;
+}
+ 
+/* Form fields */
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  margin-bottom: 1.25rem;
+}
+ 
+.formLabel {
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+ 
+.formInput,
+.formTextarea {
+  width: 100%;
+  padding: 0.7rem 1rem;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  outline: none;
+  transition: border-color 0.22s ease, box-shadow 0.22s ease, background 0.22s ease;
+  resize: none;
+}
+ 
+.formInput::placeholder,
+.formTextarea::placeholder {
+  color: var(--text-muted);
+}
+ 
+.formInput:focus,
+.formTextarea:focus {
+  border-color: var(--accent-blue);
+  background: rgba(37, 99, 235, 0.04);
+  box-shadow: 0 0 0 3px var(--accent-blue-glow);
+}
+ 
+.formTextarea {
+  min-height: 160px;
+  line-height: 1.6;
+}
+ 
+.btnSend {
+  width: 100%;
+  justify-content: center;
+  padding: 0.8rem 1.5rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: var(--radius-md);
+  background: var(--accent-blue);
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  transition: all 0.22s ease;
+  margin-top: 0.75rem;
+}
+.btnSend:hover {
+  background: var(--accent-blue-mid);
+  box-shadow: var(--glow-btn);
+  transform: translateY(-1px);
+}
+
+.successBox {
+  text-align: center;
+  padding: 2rem;
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-lg);
+  background: var(--bg-card);
+}
+
+.successBox h2 {
+  color: #22c55e;
+  margin-bottom: 0.5rem;
+}
+ 
+/* Connect sidebar card */
+.connectCard {
+  background: var(--bg-card);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+ 
+.connectCardTitle {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-primary);
+  margin-bottom: 1.25rem;
+}
+ 
+.socialIcons {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+ 
+.socialIcon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(37, 99, 235, 0.1);
+  border: 1px solid rgba(37, 99, 235, 0.25);
+  border-radius: var(--radius-md);
+  color: var(--accent-blue-mid);
+  font-size: 1.15rem;
+  transition: all 0.22s ease;
+  text-decoration: none;
+}
+ 
+.socialIcon:hover {
+  background: rgba(37, 99, 235, 0.2);
+  border-color: var(--accent-blue-mid);
+  color: #fff;
+  box-shadow: 0 0 16px rgba(37, 99, 235, 0.3);
+  transform: translateY(-2px);
+}
+ 
+.connectEmail {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  color: var(--accent-blue-mid);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.connectEmail:hover { color: #93c5fd; }
+ 
+/* Message activity feed */
+.messageFeed {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+ 
+.messageFeedItem {
+  padding: 1rem 0;
+  border-left: 2px solid var(--border-card);
+  padding-left: 1rem;
+  margin-left: 0.25rem;
+  position: relative;
+  transition: border-color 0.2s;
+}
+ 
+.messageFeedItem::before {
+  content: '';
+  position: absolute;
+  left: -5px;
+  top: 1.1rem;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent-blue);
+  box-shadow: 0 0 8px var(--accent-blue);
+}
+ 
+.message-feed-item:hover { border-color: var(--accent-blue-mid); }
+ 
+.message-feed-item__label {
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin-bottom: 0.2rem;
+}
+ 
+.message-feed-item__value {
+  font-family: var(--font-body);
+  font-size: 0.88rem;
+  color: var(--accent-blue-mid);
+  font-weight: 500;
+}
+ 
+/* ── Responsive ─────────────────────────────────────────────── */
+@media (max-width: 768px) {
+  .about-layout {
+    grid-template-columns: 1fr;
+  }
+  .about-avatar-wrap {
+    flex-direction: row;
+    align-items: center;
+    gap: 1.5rem;
+  }
+  .about-avatar { width: 100px; height: 100px; }
+  .about-avatar-wrap::after { display: none; }
+ 
+  .contact-layout {
+    grid-template-columns: 1fr;
+  }
+}

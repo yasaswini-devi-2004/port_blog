@@ -1,0 +1,156 @@
+.container {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.section {
+  padding: 5rem 0;
+}
+
+/* ── About Page ─────────────────────────────────────────────── */
+.aboutLayout {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 3rem;
+  align-items: flex-start;
+  padding-top: 2rem;
+}
+ 
+/* Avatar */
+.aboutAvatarWrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+  position: relative;
+}
+ 
+.aboutAvatar {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid rgba(59, 130, 246, 0.4);
+  box-shadow:
+    0 0 0 6px rgba(37, 99, 235, 0.08),
+    0 0 40px rgba(37, 99, 235, 0.25),
+    0 0 80px rgba(37, 99, 235, 0.1);
+  background: #1e293b;
+  position: relative;
+}
+ 
+.aboutAvatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+ 
+/* Glowing ring under avatar */
+.aboutAvatarWrap::after {
+  content: '';
+  display: block;
+  width: 120px;
+  height: 6px;
+  background: radial-gradient(ellipse, rgba(37, 99, 235, 0.55) 0%, transparent 80%);
+  border-radius: 50%;
+  margin-top: 0.75rem;
+}
+
+ 
+/* About bio text area */
+.aboutBio { }
+ 
+.aboutBio p {
+  font-size: 0.93rem;
+  color: var(--text-secondary);
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+  font-weight:bold;
+}
+ 
+.aboutSkillsHeading {
+  font-family: var(--font-display);
+  font-size: 0.5rem;
+  font-weight: 500;
+  color: var(--text-primary);
+  margin-bottom: 0.75rem;
+}
+ 
+.aboutSkillsList {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 2rem;
+}
+ 
+.aboutSkillsList li {
+  position: relative;
+  padding-left: 1.25rem;
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  line-height: 1.9;
+}
+ 
+.aboutSkillsList li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.6em;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent-blue-mid);
+  box-shadow: 0 0 8px var(--accent-blue-mid);
+}
+ 
+/* Tech stack pill buttons */
+.techStack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+ 
+.techPill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1.1rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-md);
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text-primary);
+  transition: all 0.22s ease;
+  cursor: default;
+  margin-bottom:2rem;
+}
+ 
+.techPill:hover {
+  border-color: var(--accent-blue-mid);
+  box-shadow: 0 0 14px rgba(37, 99, 235, 0.2);
+  background: var(--bg-card-hover);
+}
+ 
+.techPillIcon {
+  width: 22px;
+  height: 22px;
+  border-radius: 4px;
+  overflow: hidden;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+ 
+/* Icon color variants */
+.techPillIconNextjs  { background: #000; color: #fff; }
+.techPillIconReact   { background: #0d1b2e; color: #61dafb; }
+.tech-pillIconNodejs  { background: #1a2e1a; color: #6cc24a; }
+.techPillIconTs      { background: #007acc; color: #fff; }
+.techPillIconPg      { background: #1e2d40; color: #336791; }
+ 

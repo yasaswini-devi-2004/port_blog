@@ -1,0 +1,86 @@
+/* ── Navigation ─────────────────────────────────────────────── */
+.navWrapper {
+  position: fixed;
+  top: 1rem;
+  left: 0;
+  width: 100%;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center; /* center navbar */
+}
+
+/* LEFT NAME */
+.navBrand {
+  position: absolute; /* keep this */
+  left: 2rem;
+  top: 50%;
+  transform: translateY(-50%);
+
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+.nav {
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+  height: var(--nav-height);
+  padding: 0 2.5rem;
+  background: rgba(13, 17, 32, 0.75);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid var(--border-subtle);
+  border-radius: 999px;
+  box-shadow: 0 4px 32px rgba(0, 0, 0, 0.5);
+}
+
+.navLogo {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-sm);
+  background: var(--accent-blue);
+  flex-shrink: 0;
+}
+
+.navLinks {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  list-style: none;
+}
+
+.navLink {
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  transition: color 0.2s ease;
+  position: relative;
+}
+
+.navLink::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--accent-blue-mid);
+  border-radius: 2px;
+  transition: width 0.25s ease;
+}
+
+.navLink:hover,
+.navLink.active {
+  color: var(--text-primary);
+}
+.navLink:hover::after,
+.navLink.active::after {
+  width: 100%;
+}
+
+.active {
+  color: var(--text-primary);
+}

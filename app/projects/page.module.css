@@ -1,0 +1,134 @@
+.container {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.section {
+  padding: 5rem 0;
+}
+
+/* ── Blog List ──────────────────────────────────────────────── */
+.blogSearch {
+  width: 100%;
+  max-width: 560px;
+  padding: 0.7rem 1.2rem;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  outline: none;
+  transition: border-color 0.22s ease, box-shadow 0.22s ease;
+  margin-bottom: 2.5rem;
+}
+
+.blogSearch::placeholder { color: var(--text-muted); }
+
+.blogSearch:focus {
+  border-color: var(--accent-blue);
+  box-shadow: 0 0 0 3px var(--accent-blue-glow);
+}
+
+.blogList {
+  display: flex;
+  flex-direction: column;
+}
+
+.blogItem {
+  padding: 1.75rem 0;
+  border-bottom: 1px solid var(--border-subtle);
+  transition: padding-left 0.22s ease;
+}
+
+.blogItem:hover { padding-left: 0.5rem; }
+
+.blogItemTitle {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--accent-blue-mid);
+  margin-bottom: 0.5rem;
+  transition: color 0.2s;
+}
+
+.blogItem:hover .blogItemTitle { color: #93c5fd; }
+
+.blogItemExcerpt {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  line-height: 1.65;
+  margin-bottom: 0.75rem;
+}
+
+/* Tags */
+.tagList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.tag {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  padding: 0.2rem 0.65rem;
+  background: var(--tag-bg);
+  border: 1px solid var(--tag-border);
+  border-radius: 999px;
+  color: var(--text-link);
+}
+
+.tag:hover {
+  background: rgba(37, 99, 235, 0.22);
+  border-color: var(--accent-blue-mid);
+}
+
+/* ── Blog Post ─────────────────────────────────────── */
+
+.postContent {
+  max-width: 72ch;
+  font-size: 0.975rem;
+  color: var(--text-secondary);
+  line-height: 1.8;
+}
+
+/* Scoped headings */
+.postContent h2 {
+  font-size: 1.4rem;
+  margin: 2rem 0 0.75rem;
+}
+
+.postContent h3 {
+  font-size: 1.15rem;
+  margin: 1.5rem 0 0.5rem;
+}
+
+.postContent p { margin-bottom: 1rem; }
+
+.postContent ul,
+.postContent ol {
+  padding-left: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.postContent li {
+  margin-bottom: 0.35rem;
+}
+
+/* ✅ FIXED CODE BLOCKS (scoped properly) */
+
+.postContent pre {
+  background: var(--code-bg);
+  border-radius: var(--radius-md);
+  padding: 1.25rem;
+  margin: 1.5rem 0;
+  overflow-x: auto;
+}
+
+.postContent code {
+  font-family: var(--font-mono);
+  background: rgba(59, 130, 246, 0.1);
+  padding: 0.15em 0.45em;
+  border-radius: 4px;
+}
